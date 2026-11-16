@@ -1,0 +1,185 @@
+{
+ "title": "前置詞と接続詞（because と because of など）",
+ "part": "Part 5 / Part 6",
+ "point": "後ろが文なら接続詞、後ろが名詞だけなら前置詞を選びます。",
+ "example": "Because of the rain, the event was moved indoors.（雨のせいで、イベントは屋内に移された）",
+ "rem_hint": "because と because of、使い分けできる？5分だけ見てこ！",
+ "brief": [
+  "英語には、後ろに「主語＋動詞の文」が続く語と、後ろに「名詞だけ」が続く語があります。前者を接続詞、後者を前置詞と呼びます。見た目が似ていても役割が違うので、空所の後ろに何があるかで選びます。",
+  "たとえば because（〜なので）は接続詞で、後ろに文が来ます。because of（〜のせいで）は前置詞で、後ろに名詞が来ます。Because it rained のあとは it rained という文、Because of the rain のあとは the rain という名詞です。",
+  "同じように、although（〜だけれども）は接続詞で後ろに文、despite（〜にもかかわらず）は前置詞で後ろに名詞が来ます。during（〜の間に）は前置詞で後ろに名詞、while（〜している間に）は接続詞で後ろに文が来ます。",
+  "見分け方は単純で、空所の後ろを見て、主語と動詞がそろっていれば接続詞、名詞のかたまりだけなら前置詞を選びます。名詞のかたまりには、the meeting、his absence、heavy traffic のように、冠詞や所有格のついた名詞が含まれます。",
+  "注意したいのは、動名詞（動詞に ing をつけて名詞のように使う形）です。despite arriving late のように、ing で終わる形は名詞として扱われるので、前置詞のあとに置けます。",
+  "TOEIC Part 5 と Part 6 では、この違いを問う問題が繰り返し出ます。意味だけで選ぶと引っかかるので、後ろの形を必ず確認してください。"
+ ],
+ "items": [
+  {
+   "type": "interp",
+   "s": "Because the shipment was delayed, the manager called the client.",
+   "ask": "この文で「遅れた」のは何ですか。",
+   "ch": [
+    "出荷（shipment）",
+    "お客（client）"
+   ],
+   "a": 0,
+   "why": "Because のあとに the shipment was delayed という文があり、遅れたのは出荷です。"
+  },
+  {
+   "type": "interp",
+   "s": "Because of the manager, the shipment arrived on time.",
+   "ask": "この文で「時間通りに着いた」のは何ですか。",
+   "ch": [
+    "部長（manager）",
+    "出荷（shipment）"
+   ],
+   "a": 1,
+   "why": "Because of のあとは名詞 the manager だけで理由を示し、主語は the shipment です。"
+  },
+  {
+   "type": "interp",
+   "s": "Despite the complaint, the customer renewed the contract.",
+   "ask": "この文で「契約を更新した」のは誰ですか。",
+   "ch": [
+    "お客（customer）",
+    "苦情を言った別の人"
+   ],
+   "a": 0,
+   "why": "Despite のあとは名詞 the complaint だけなので、主語は the customer です。"
+  },
+  {
+   "type": "interp",
+   "s": "Although the customer complained, the sales team kept the contract.",
+   "ask": "この文で「苦情を言った」のは誰ですか。",
+   "ch": [
+    "お客（customer）",
+    "営業チーム（sales team）"
+   ],
+   "a": 0,
+   "why": "Although のあとの文 the customer complained の主語が苦情を言った人です。"
+  },
+  {
+   "type": "interp",
+   "s": "During the meeting, Mr. Ito took notes for his team.",
+   "ask": "伊藤さんがメモを取ったのはいつですか。",
+   "ch": [
+    "会議の間",
+    "会議が終わったあと"
+   ],
+   "a": 0,
+   "why": "During は前置詞で、後ろの名詞 the meeting の最中を指します。"
+  },
+  {
+   "type": "interp",
+   "s": "While the manager was speaking, the staff listened carefully.",
+   "ask": "スタッフが注意して聞いたのはいつですか。",
+   "ch": [
+    "部長が話している間",
+    "部長が話し終わったあと"
+   ],
+   "a": 0,
+   "why": "While のあとの文 the manager was speaking の最中を指しています。"
+  },
+  {
+   "type": "interp",
+   "s": "Because of heavy traffic, the driver was late for the delivery.",
+   "ask": "ドライバーが遅れた理由は何ですか。",
+   "ch": [
+    "ひどい渋滞",
+    "配達の予定変更"
+   ],
+   "a": 0,
+   "why": "Because of のあとの名詞 heavy traffic が遅れた理由です。"
+  },
+  {
+   "type": "interp",
+   "s": "Although the office was quiet, the new worker felt nervous.",
+   "ask": "この文の内容に合うのはどちらですか。",
+   "ch": [
+    "オフィスは静かだった",
+    "オフィスはうるさかった"
+   ],
+   "a": 0,
+   "why": "Although のあとの文 the office was quiet がそのまま事実を伝えています。"
+  },
+  {
+   "type": "part5",
+   "s": "___ the weather was bad, the team finished the shipment on time.",
+   "ask": "空所に入る語を選ぶ。",
+   "ch": [
+    "Despite",
+    "Because of",
+    "Although",
+    "During"
+   ],
+   "a": 2,
+   "why": "後ろに the weather was bad という文があるので、接続詞の Although を選びます。"
+  },
+  {
+   "type": "part5",
+   "s": "The meeting was postponed ___ the manager's absence.",
+   "ask": "空所に入る語を選ぶ。",
+   "ch": [
+    "because",
+    "because of",
+    "although",
+    "while"
+   ],
+   "a": 1,
+   "why": "後ろが名詞 the manager's absence だけなので、前置詞の because of を選びます。"
+  },
+  {
+   "type": "part5",
+   "s": "___ the long discussion, the team could not agree on the plan.",
+   "ask": "空所に入る語を選ぶ。",
+   "ch": [
+    "Although",
+    "While",
+    "Despite",
+    "Because"
+   ],
+   "a": 2,
+   "why": "後ろが名詞 the long discussion なので、前置詞の Despite を選びます。"
+  },
+  {
+   "type": "part5",
+   "s": "___ the presentation, several clients asked questions about the price.",
+   "ask": "空所に入る語を選ぶ。",
+   "ch": [
+    "While",
+    "During",
+    "Although",
+    "Because"
+   ],
+   "a": 1,
+   "why": "後ろが名詞 the presentation だけなので、前置詞の During を選びます。"
+  },
+  {
+   "type": "part5",
+   "s": "___ the staff were preparing the report, the manager reviewed the contract.",
+   "ask": "空所に入る語を選ぶ。",
+   "ch": [
+    "During",
+    "Despite",
+    "Because of",
+    "While"
+   ],
+   "a": 3,
+   "why": "後ろに the staff were preparing という文があるので、接続詞の While を選びます。"
+  },
+  {
+   "type": "part5",
+   "s": "The order was canceled ___ the customer changed his plan.",
+   "ask": "空所に入る語を選ぶ。",
+   "ch": [
+    "because",
+    "because of",
+    "despite",
+    "during"
+   ],
+   "a": 0,
+   "why": "後ろに the customer changed his plan という文があるので、接続詞の because を選びます。"
+  }
+ ],
+ "id": "u06",
+ "created": "2026-11-16"
+}

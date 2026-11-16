@@ -39,6 +39,14 @@
    "point": "空所の前後の形で、必要な品詞を決める練習をします。",
    "example": "The manager made a quick decision.（マネージャーは素早い決定をした）",
    "rem_hint": "品詞の見分け、語尾でサッと解けるようになろう"
+  },
+  {
+   "id": "u06",
+   "title": "前置詞と接続詞（because と because of など）",
+   "part": "Part 5 / Part 6",
+   "point": "後ろが文なら接続詞、後ろが名詞だけなら前置詞を選びます。",
+   "example": "Because of the rain, the event was moved indoors.（雨のせいで、イベントは屋内に移された）",
+   "rem_hint": "because と because of、使い分けできる？5分だけ見てこ！"
   }
  ]
 }
